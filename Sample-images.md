@@ -12,7 +12,7 @@ Clicking on the categories - always visible at the top of all pages on the websi
 
 ![Category Page sample image](https://user-images.githubusercontent.com/70978563/92741382-dac51780-f37e-11ea-96a8-62140b70ece3.png)
 
-Clicking on an article opens up the page featured below. Note that the update to the theme now includes a section of links to 15 related articles (based on category) beneath the key words.
+Clicking on an article opens up the page featured below. Note that the update to the theme now includes a section of links to 15 related articles (based on category) beneath the key words. Also not featured in these images are the comment boxes which can be activated on any page apart from article list pages (homepage, author pages, category pages).
 
 ![Article Page sample image](https://user-images.githubusercontent.com/70978563/92741535-034d1180-f37f-11ea-9fa0-46bb715d1bf3.png)
 
