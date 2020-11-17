@@ -1,4 +1,8 @@
-The homepage contains two sections: one with static articles to give 'structure' to the site and less of a 'total wiki' feel and then beneath those few static articles (whose excerpts can practically function as homepage content if desired), a series of featured and important articles can appear. This allows for what is featured on the homepage to easily be changed as per changing needs. For collaborative communal sites, this means that member content can also appear on the homepage. Finally, the search function is prominent because as content increases, this function assists with the further finding and interrelating of site content.
+The homepage contains two sections: one with static articles to give 'structure' to the site and less of a 'total wiki' feel and then beneath those few static articles (whose excerpts can practically function as homepage content if desired), a series of featured and important articles can appear. This allows for what is featured on the homepage to easily be changed as per changing needs. 
+
+For collaborative communal sites, this means that member content can also appear on the homepage. 
+
+Finally, the search function is prominent because as content increases, this function assists with the further finding and interrelating of site content. The search function is also useful for sites with dozens of members as it enables location of author content (which is also linked to by clicking on an author link within an individual article).
 
 ![Homepage sample image](https://user-images.githubusercontent.com/70978563/92740772-4d81c300-f37e-11ea-98b7-19889fba4f51.png)
 
