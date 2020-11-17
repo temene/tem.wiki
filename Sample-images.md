@@ -1,4 +1,4 @@
-The homepage contains two sections: one with static articles to give 'structure' to the site and less of a 'total wiki' feel and then beneath those few static articles (whose excerpts can practically function as homepage content if desired), a series of featured and important articles can appear. This allows for what is featured on the homepage to easily be changed as per changing needs. 
+The homepage contains two sections: one with static articles to give 'structure' to the site and less of a 'total wiki' feel and then beneath those few static articles (whose excerpts can practically function as homepage content if desired), a series of featured and important articles can appear. This allows for what is featured on the homepage to easily be changed as per changing needs. Note that the excerpts that appear on the homepage can be quite substantial and even use HTML formatting.
 
 For collaborative communal sites, this means that member content can also appear on the homepage. 
 
